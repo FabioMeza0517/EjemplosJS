@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="js/utilidades.js"></script>
+</head>
+
+<body>
+    <h1>Ejemplo JavaScrpit</h1>
+    <h2>Ejemplo Bonificacion Arbol DOM</h2>
+
+    <script>
+        
+        // h1 = document.createElement('h1')
+        // h1Text = document.createTextNode('Texto creado en modo ejecucion')
+        // h1.appendChild(h1Text);
+        // document.body.appendChild(h1)
+
+        // p = document.createElement('p')
+        // p.textContent = 'P creado por JS'
+        // document.body.appendChild(p)
+
+        // pDos = document.createElement('pDos')
+        // pDos.textContent = 'P creado  con JS'
+        // document.body.appendChild(pDos)
+
+        createElementWithText('h1', 'Ejemplo h1 dinamico')
+        createElementWithText('p', 'Ejemplo p dinamico')
+        createElementWithText('h2', 'Ejemplo h2 dinamico')
+        createElementWithText('h2', 'Hola mundo')
+
+        createImage('recursos\\imagenes\\imagen.webp', 'Ejemplo de imagen relativa')
+    </script>
+    
+</body>
+
+</html>
